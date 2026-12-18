@@ -80,7 +80,6 @@ MySQL-Employee-Database-Queries/
 4. Execute `Employee_Database_Queries.sql` to perform the assignment queries.
 5. Review the query outputs in MySQL Workbench.
 
-**Note:** The employee data insertion script assumes that the database and required tables have already been created using the previous assignment. Execute the data insertion script only once on a fresh dataset to avoid duplicate records.
 
 ## Screenshots and Results
 
@@ -88,7 +87,7 @@ The `Screenshots` folder contains nine organised images documenting the database
 
 ## Assignment Instructions
 
-The original university assignment requirements are available in:
+The original assignment requirements are available in:
 
 `MySQL_Assignment_2_Instructions.pdf`
 
