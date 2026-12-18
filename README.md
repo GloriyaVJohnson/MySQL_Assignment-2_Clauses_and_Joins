@@ -98,11 +98,12 @@ The original assignment requirements are available in:
 - SQL
 - GitHub
 
+## Project Title
+**MySQL Employee Database Queries**
+
 ## Author
 
 **Gloriya V. Johnson**
-
-AI-Driven Data Analytics Learner
 
 ---
 
